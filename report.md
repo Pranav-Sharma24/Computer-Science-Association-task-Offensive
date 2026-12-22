@@ -1,9 +1,8 @@
 # IgniteFest 2026 — Red Team Security Assessment
 
 **Target:** `https://csa2026.pythonanywhere.com`  
-**Assessment window:** 4–5 November 2026 (based on captured browser evidence)  
-**Assessor:** `[Your name / team]`  
-**Status:** Final draft — add assessor/team details before submission.
+**Assessment window:** 4–5 November 2026   
+**Assessor:** `Pranav Sharma`  
 
 ## 1. Executive Summary
 
